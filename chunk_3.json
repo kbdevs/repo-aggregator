@@ -4,6 +4,22 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_3.json",
   "apps": [
     {
+      "name": "Facelab",
+      "type": 1,
+      "bundleID": "com.lyrebirdstudio.facelab",
+      "bundleIdentifier": "com.lyrebirdstudio.facelab",
+      "version": "2.96",
+      "versionDate": "2026-10-07",
+      "fullDate": "20261007182330",
+      "size": 390663178,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-10-2026/Facelab_2.96_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-10-2026/Facelab_2.96_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyrebirdstudio.facelab.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyrebirdstudio.facelab.png"
+    },
+    {
       "name": "TranslateNow",
       "type": 1,
       "bundleID": "solutions.wzp.translator",
@@ -1986,22 +2002,6 @@
       "localizedDescription": "Injected with Boost Membership",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bandlab.bandlab.iphone.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bandlab.bandlab.iphone.png"
-    },
-    {
-      "name": "OnTheWay",
-      "type": 1,
-      "bundleID": "ideastudio.Weather-on-the-Way",
-      "bundleIdentifier": "ideastudio.Weather-on-the-Way",
-      "version": "2.5.5",
-      "versionDate": "2026-05-20",
-      "fullDate": "20260520131727",
-      "size": 44137025,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-05-2026/OnTheWay_2.5.5_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-05-2026/OnTheWay_2.5.5_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Pro",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ideastudio.Weather-on-the-Way.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ideastudio.Weather-on-the-Way.png"
     }
   ],
   "userInfo": {}

@@ -4,6 +4,22 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_4.json",
   "apps": [
     {
+      "name": "OnTheWay",
+      "type": 1,
+      "bundleID": "ideastudio.Weather-on-the-Way",
+      "bundleIdentifier": "ideastudio.Weather-on-the-Way",
+      "version": "2.5.5",
+      "versionDate": "2026-05-20",
+      "fullDate": "20260520131727",
+      "size": 44137025,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-05-2026/OnTheWay_2.5.5_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-05-2026/OnTheWay_2.5.5_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Pro",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ideastudio.Weather-on-the-Way.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ideastudio.Weather-on-the-Way.png"
+    },
+    {
       "name": "calimoto",
       "type": 1,
       "bundleID": "com.calimoto.calimoto",
@@ -1458,22 +1474,6 @@
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.badoo.BadooSPP.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.badoo.BadooSPP.png"
-    },
-    {
-      "name": "Moment",
-      "type": 1,
-      "bundleID": "com.momentinc.procamera",
-      "bundleIdentifier": "com.momentinc.procamera",
-      "version": "1.1.2",
-      "versionDate": "2026-03-23",
-      "fullDate": "20260323195834",
-      "size": 15254034,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-03-2026/Moment_1.1.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-03-2026/Moment_1.1.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Pro",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.momentinc.procamera.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.momentinc.procamera.png"
     },
     {
       "name": "koala",
