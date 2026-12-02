@@ -4,6 +4,70 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_3.json",
   "apps": [
     {
+      "name": "Evermusic",
+      "type": 1,
+      "bundleID": "com.leshko.cloudplayer",
+      "bundleIdentifier": "com.leshko.cloudplayer",
+      "version": "9.0",
+      "versionDate": "2026-10-21",
+      "fullDate": "20261021173413",
+      "size": 114138751,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Evermusic_9.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Evermusic_9.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leshko.cloudplayer.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leshko.cloudplayer.png"
+    },
+    {
+      "name": "DeviceMonitor",
+      "type": 1,
+      "bundleID": "org.fastdevsproject.altervista.Device-Monitor",
+      "bundleIdentifier": "org.fastdevsproject.altervista.Device-Monitor",
+      "version": "27.0.1",
+      "versionDate": "2026-10-21",
+      "fullDate": "20261021172120",
+      "size": 98132317,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/DeviceMonitor_27.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/DeviceMonitor_27.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.fastdevsproject.altervista.Device-Monitor.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.fastdevsproject.altervista.Device-Monitor.png"
+    },
+    {
+      "name": "Clarity",
+      "type": 1,
+      "bundleID": "com.moodtools.thoughtdiary",
+      "bundleIdentifier": "com.moodtools.thoughtdiary",
+      "version": "5.5.28",
+      "versionDate": "2026-10-21",
+      "fullDate": "20261021172013",
+      "size": 177689003,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Clarity_5.5.28_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Clarity_5.5.28_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Pro",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moodtools.thoughtdiary.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moodtools.thoughtdiary.png"
+    },
+    {
+      "name": "BEAT",
+      "type": 1,
+      "bundleID": "reels-maker-one",
+      "bundleIdentifier": "reels-maker-one",
+      "version": "2.0.0",
+      "versionDate": "2026-10-21",
+      "fullDate": "20261021171836",
+      "size": 115898490,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/BEAT_2.0.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/BEAT_2.0.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/reels-maker-one.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/reels-maker-one.png"
+    },
+    {
       "name": "Facelab",
       "type": 1,
       "bundleID": "com.lyrebirdstudio.facelab",
@@ -164,22 +228,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.photoeditor.polish.png"
     },
     {
-      "name": "PlanesLiveFree",
-      "type": 1,
-      "bundleID": "com.apalonapps.planesfree",
-      "bundleIdentifier": "com.apalonapps.planesfree",
-      "version": "3.10.59",
-      "versionDate": "2026-09-23",
-      "fullDate": "20260923182312",
-      "size": 128634185,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-09-2026/PlanesLiveFree_3.10.59_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-09-2026/PlanesLiveFree_3.10.59_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.planesfree.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.planesfree.png"
-    },
-    {
       "name": "Labbet",
       "type": 1,
       "bundleID": "app.labbet.labbet",
@@ -194,22 +242,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.labbet.labbet.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.labbet.labbet.png"
-    },
-    {
-      "name": "ColoringBook",
-      "type": 1,
-      "bundleID": "com.apalonapps.clrbook",
-      "bundleIdentifier": "com.apalonapps.clrbook",
-      "version": "1.5.8",
-      "versionDate": "2026-09-22",
-      "fullDate": "20260922044539",
-      "size": 180100483,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2026/ColoringBook_1.5.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2026/ColoringBook_1.5.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png"
     },
     {
       "name": "Peachy",
@@ -1604,22 +1636,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.beauchamp.Messenger.external.png"
     },
     {
-      "name": "Pinterest",
-      "type": 1,
-      "bundleID": "pinterest",
-      "bundleIdentifier": "pinterest",
-      "version": "14.20",
-      "versionDate": "2026-05-30",
-      "fullDate": "20260530025321",
-      "size": 126605999,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-05-2026/Pinterest_14.20_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-05-2026/Pinterest_14.20_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Premium",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/pinterest.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/pinterest.png"
-    },
-    {
       "name": "Benky",
       "type": 1,
       "bundleID": "app.benkyo.Benkyo",
@@ -1986,22 +2002,6 @@
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.fitbod.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.fitbod.png"
-    },
-    {
-      "name": "BandLab",
-      "type": 1,
-      "bundleID": "com.bandlab.bandlab.iphone",
-      "bundleIdentifier": "com.bandlab.bandlab.iphone",
-      "version": "11.24.0",
-      "versionDate": "2026-05-20",
-      "fullDate": "20260520132234",
-      "size": 119884424,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-05-2026/BandLab_11.24.0_Boost_Membership_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-05-2026/BandLab_11.24.0_Boost_Membership_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Boost Membership",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bandlab.bandlab.iphone.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bandlab.bandlab.iphone.png"
     }
   ],
   "userInfo": {}
