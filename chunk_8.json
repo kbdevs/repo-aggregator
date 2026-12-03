@@ -4,6 +4,32 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_8.json",
   "apps": [
     {
+      "name": "Scenic Motorcycle Navigation (Hacked)",
+      "type": 1,
+      "bundleID": "com.pinguido.scenic",
+      "bundleIdentifier": "com.pinguido.scenic",
+      "version": "4.43",
+      "versionDate": "2026-08-09",
+      "fullDate": "20260809141613",
+      "size": 148853473,
+      "down": "https://appstore.sidelix.vip/download-repo-source/2239",
+      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2239",
+      "download_page_url": "https://appstore.sidelix.vip/apps/11/2476",
+      "appstore_download_count": 164,
+      "developerName": "sidelix",
+      "localizedDescription": "TAKE THE SCENIC ROUTE \u2014 The app motorcycle riders swear by. 30 million hours ridden, 200,000+ user-designed routes, 4.7 star rating worldwide.\r\n\r\nGET THERE YOUR WAY \u2014 Curvy routes, beauty routes, unpaved adventures. Scenic finds the twistiest roads automatically, anywhere in the world. You choose how to get there \u2014 the rest is just riding.\r\n\r\nPLAN LIKE A PRO \u2014 Drop pins, set stops, pick your routing mode. Share your route with fellow riders before you even leave.\r\n\r\nDISCOVER EPIC ROADS \u2014 Browse thousands of routes shared and rated by local riders. Search any area, generate a round trip, or import a GPX, Google Maps link, or KML file. All your routes, one app.\r\n\r\nFOCUS ON THE ROAD \u2014 Turn-by-turn navigation, glove-friendly controls, an",
+      "icon": "https://appstore.sidelix.vip/images/icon_6a788b793dd1c.jpg",
+      "iconURL": "https://appstore.sidelix.vip/images/icon_6a788b793dd1c.jpg",
+      "requires_trollstore": false,
+      "requires_jailbreak": false,
+      "install_notes": "After installing, go to Settings > General > VPN & Device Management to trust the certificate.",
+      "support_url": "https://nabzclan.vip/threads/official-nabz-clan-social-medias.13/",
+      "developer_url": "https://appstore.sidelix.vip/developer/11",
+      "tags": [
+        "Tweaked App"
+      ]
+    },
+    {
       "name": "Horizon (Hacked)",
       "type": 1,
       "bundleID": "com.ketchapp.horizon",
@@ -3232,33 +3258,6 @@
       "developer_url": "https://appstore.sidelix.vip/developer/11",
       "tags": [
         "Free Paid Apps"
-      ]
-    },
-    {
-      "name": "CapCut - Video Editor (Hacked)",
-      "type": 1,
-      "bundleID": "com.lemon.lvoverseas",
-      "bundleIdentifier": "com.lemon.lvoverseas",
-      "version": "16.3.0",
-      "versionDate": "2026-07-11",
-      "fullDate": "20260711205711",
-      "size": 326487180,
-      "down": "https://appstore.sidelix.vip/download-repo-source/1853",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1853",
-      "download_page_url": "https://appstore.sidelix.vip/apps/11/2090",
-      "appstore_download_count": 40362,
-      "developerName": "sidelix",
-      "localizedDescription": "Features:\r\n- CapCut Pro unlocked\r\n- Updated to the latest version\r\n- Use a VPN to access features\r\n\r\nHow to: \r\n\r\n- Find a vpn and point it to any U.S state to see premium content",
-      "icon": "https://appstore.sidelix.vip/images/icon_6a52ade9d76c1.jpg",
-      "iconURL": "https://appstore.sidelix.vip/images/icon_6a52ade9d76c1.jpg",
-      "requires_trollstore": false,
-      "requires_jailbreak": false,
-      "install_notes": "After installing, go to Settings > General > VPN & Device Management to trust the certificate.",
-      "support_url": "https://nabzclan.vip/threads/official-nabz-clan-social-medias.13/",
-      "developer_url": "https://appstore.sidelix.vip/developer/11",
-      "tags": [
-        "Tweaked App",
-        "Media"
       ]
     }
   ],
