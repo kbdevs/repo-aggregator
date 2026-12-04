@@ -4,6 +4,22 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_5.json",
   "apps": [
     {
+      "name": "PapasScooperiaToGo",
+      "type": 2,
+      "bundleID": "com.flipline.papasscooperiatogo",
+      "bundleIdentifier": "com.flipline.papasscooperiatogo",
+      "version": "1.1.0",
+      "versionDate": "2026-02-02",
+      "fullDate": "20260202200141",
+      "size": 45150856,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-02-2026/PapasScooperiaToGo_1.1.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-02-2026/PapasScooperiaToGo_1.1.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Premium",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.flipline.papasscooperiatogo.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.flipline.papasscooperiatogo.png"
+    },
+    {
       "name": "PapasPizzeriaToGo",
       "type": 2,
       "bundleID": "com.flipline.papaspizzeriatogo",
@@ -450,22 +466,6 @@
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/jp.ebisusoft.shiftworkcallite.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/jp.ebisusoft.shiftworkcallite.png"
-    },
-    {
-      "name": "YouTubeOLED",
-      "type": 1,
-      "bundleID": "com.google.ios.youtube",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "version": "21.02.3",
-      "versionDate": "2026-01-13",
-      "fullDate": "20260113071103",
-      "size": 127746378,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-01-2026/YouTubeOLED_21.02.3_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-01-2026/YouTubeOLED_21.02.3_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Premium",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.google.ios.youtube.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.google.ios.youtube.png"
     },
     {
       "name": "GrowIt",
