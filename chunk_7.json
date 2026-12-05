@@ -4,6 +4,54 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_7.json",
   "apps": [
     {
+      "name": "AIDA64",
+      "type": 1,
+      "bundleID": "com.finalwire.aida64",
+      "bundleIdentifier": "com.finalwire.aida64",
+      "version": "1.61",
+      "versionDate": "2025-09-06",
+      "fullDate": "20250906004133",
+      "size": 4925137,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-09-2025/AIDA64_1.61_IAP_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-09-2025/AIDA64_1.61_IAP_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with IAP",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.finalwire.aida64.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.finalwire.aida64.png"
+    },
+    {
+      "name": "Melodia",
+      "type": 1,
+      "bundleID": "co.appnation.aimusic",
+      "bundleIdentifier": "co.appnation.aimusic",
+      "version": "3.1.1",
+      "versionDate": "2025-09-05",
+      "fullDate": "20250905153427",
+      "size": 75727079,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-09-2025/Melodia_3.1.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-09-2025/Melodia_3.1.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Pro",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.appnation.aimusic.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.appnation.aimusic.png"
+    },
+    {
+      "name": "womenlose",
+      "type": 1,
+      "bundleID": "com.leapfitness.womenlose",
+      "bundleIdentifier": "com.leapfitness.womenlose",
+      "version": "1.7.3",
+      "versionDate": "2025-09-05",
+      "fullDate": "20250905130743",
+      "size": 261909864,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-09-2025/womenlose_1.7.3_IAP_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-09-2025/womenlose_1.7.3_IAP_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with IAP",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapfitness.womenlose.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapfitness.womenlose.png"
+    },
+    {
       "name": "Linkjar",
       "type": 1,
       "bundleID": "ventures.bench.linkjar-ios",
@@ -802,26 +850,6 @@
       "localizedDescription": "Injected with IAP",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.foreflight.ForeFlightMobile.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.foreflight.ForeFlightMobile.png"
-    },
-    {
-      "beta": false,
-      "name": "Flycast",
-      "bundleIdentifier": "com.flyinghead.Flycast",
-      "developerName": "Flyinghead",
-      "subtitle": "Dreamcast, Naomi and Atomiswave emulator.",
-      "version": "v2.5",
-      "versionDate": "2025-05-07T11:36:00+02:00",
-      "versionDescription": "DCNet support, new on-screen gamepad",
-      "downloadURL": "https://github.com/flyinghead/flycast/releases/download/v2.5/Flycast-2.5.ipa",
-      "localizedDescription": "Flycast is a Dreamcast, Naomi, Naomi 2 and Atomiswave emulator.",
-      "iconURL": "https://github.com/flyinghead/flycast/raw/master/shell/linux/flycast.png",
-      "tintColor": "9b54fd",
-      "size": 8161611,
-      "screenshotURLs": [
-        "https://github.com/flyinghead/flycast/raw/master/shell/imgs/screenshot1.png",
-        "https://github.com/flyinghead/flycast/raw/master/shell/imgs/screenshot2.png",
-        "https://github.com/flyinghead/flycast/raw/master/shell/imgs/screenshot3.png"
-      ]
     },
     {
       "name": "Solar Smash (Hacked)",
@@ -2696,58 +2724,6 @@
       "install_notes": "After installing, go to Settings > General > VPN & Device Management to trust the certificate.",
       "support_url": "https://nabzclan.vip/threads/official-nabz-clan-social-medias.13/",
       "developer_url": "https://appstore.sidelix.vip/developer/13",
-      "tags": [
-        "Tweaked App"
-      ]
-    },
-    {
-      "name": "ParallelLive",
-      "type": 1,
-      "bundleID": "com.bigbrains.parallel",
-      "bundleIdentifier": "com.bigbrains.parallel",
-      "version": "2.3.47",
-      "versionDate": "2026-08-10",
-      "fullDate": "20260810090049",
-      "size": 185456447,
-      "down": "https://appstore.sidelix.vip/download-repo-source/1485",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1485",
-      "download_page_url": "https://appstore.sidelix.vip/apps/13/1885",
-      "appstore_download_count": 433,
-      "developerName": "Holloway",
-      "localizedDescription": "Injected with Pro",
-      "icon": "https://appstore.sidelix.vip/images/icon_6a79931bef1a8.jpg",
-      "iconURL": "https://appstore.sidelix.vip/images/icon_6a79931bef1a8.jpg",
-      "requires_trollstore": false,
-      "requires_jailbreak": false,
-      "install_notes": "After installing, go to Settings > General > VPN & Device Management to trust the certificate.",
-      "support_url": "https://nabzclan.vip/threads/official-nabz-clan-social-medias.13/",
-      "developer_url": "https://appstore.sidelix.vip/developer/13",
-      "tags": [
-        "Tweaked App"
-      ]
-    },
-    {
-      "name": "Time Squared: Hours Tracker (Hacked)",
-      "type": 1,
-      "bundleID": "co.timesquared.hourstimetracker.ios",
-      "bundleIdentifier": "co.timesquared.hourstimetracker.ios",
-      "version": "3.4.1746",
-      "versionDate": "2026-08-10",
-      "fullDate": "20260810024548",
-      "size": 49014543,
-      "down": "https://appstore.sidelix.vip/download-repo-source/2268",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2268",
-      "download_page_url": "https://appstore.sidelix.vip/apps/11/2505",
-      "appstore_download_count": 144,
-      "developerName": "sidelix",
-      "localizedDescription": "Effortlessly track work hours, manage projects, and handle data collection for payroll and invoices with Time Squared\u2014the all-in-one solution that turns time management into a walk in the park. Designed for employees, freelancers, business owners, and managers, Time Squared is packed with features to keep your workday organized and efficient.\r\n\r\n[TRACK TIME ACCURATELY]\r\n\u2022 Clock in and out with a tap, track breaks, and log time on tasks with built-in GPS location tracking, and set up automatic breaks for manual time entries.\r\n\r\n[JOB & PROJECT MANAGEMENT]\r\n\u2022 Create and manage projects with detailed entries, notes, and photos, categorizing by job type, clients, or location for seamless organization.\r\n\r\n[EFFICIENT CREW MANAGEMENT]\r\n\u2022 Assign ",
-      "icon": "https://appstore.sidelix.vip/images/icon_6a793b396af7d.jpg",
-      "iconURL": "https://appstore.sidelix.vip/images/icon_6a793b396af7d.jpg",
-      "requires_trollstore": false,
-      "requires_jailbreak": false,
-      "install_notes": "After installing, go to Settings > General > VPN & Device Management to trust the certificate.",
-      "support_url": "https://nabzclan.vip/threads/official-nabz-clan-social-medias.13/",
-      "developer_url": "https://appstore.sidelix.vip/developer/11",
       "tags": [
         "Tweaked App"
       ]
