@@ -4,6 +4,22 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_4.json",
   "apps": [
     {
+      "name": "OldRoll",
+      "type": 1,
+      "bundleID": "com.zijayrate.analogcam",
+      "bundleIdentifier": "com.zijayrate.analogcam",
+      "version": "8.5.3",
+      "versionDate": "2026-05-22",
+      "fullDate": "20260522052128",
+      "size": 191902429,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-05-2026/OldRoll_8.5.3_IAP_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-05-2026/OldRoll_8.5.3_IAP_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with IAP",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zijayrate.analogcam.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zijayrate.analogcam.png"
+    },
+    {
       "name": "SofaTime",
       "type": 1,
       "bundleID": "com.theclashsoft.tvsofa3",
@@ -1794,22 +1810,6 @@
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.whatsapp.WhatsAppSMB.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.whatsapp.WhatsAppSMB.png"
-    },
-    {
-      "name": "CuteWeather",
-      "type": 1,
-      "bundleID": "at.stefanstangl.CuteWeather",
-      "bundleIdentifier": "at.stefanstangl.CuteWeather",
-      "version": "5.2.31",
-      "versionDate": "2026-03-18",
-      "fullDate": "20260318023700",
-      "size": 540691853,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-03-2026/CuteWeather_5.2.31_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-03-2026/CuteWeather_5.2.31_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png"
     },
     {
       "name": "Cure",
