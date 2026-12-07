@@ -1217,12 +1217,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11513",
-          "marketingVersion": "3.4.0-alpha.20261206.4b986f9",
-          "date": "2026-12-06",
-          "localizedDescription": "Alpha build 4b986f9 \u00b7 2026-12-06\n\nChanges in this build:\n\u2022 update dolphin\n\nInstalls alongside the stable app. Built automatically from develop \u2014 expect rough edges.",
+          "buildVersion": "11529",
+          "marketingVersion": "3.4.0-alpha.20261207.ff63178",
+          "date": "2026-12-07",
+          "localizedDescription": "Alpha build ff63178 \u00b7 2026-12-07\n\nChanges in this build:\n\u2022 [Agent] build(deps): update shared packages (#3966)\n\nInstalls alongside the stable app. Built automatically from develop \u2014 expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 790168543,
+          "size": 790194445,
           "minOSVersion": "17.0"
         }
       ],
@@ -1270,6 +1270,17 @@
         "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
       ],
       "versions": [
+        {
+          "version": "1.0.0+1796546314",
+          "buildVersion": "1796546314",
+          "date": "2026-12-06",
+          "localizedDescription": "iFly 1.0.0 (build 1796546314) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796546314/iFly-1.0.0-1796546314.ipa",
+          "size": 111294545,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
         {
           "version": "1.0.0+1796278651",
           "buildVersion": "1796278651",
@@ -2812,50 +2823,14 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1095",
-          "date": "2026-12-03T17:02:40.975Z",
+          "buildVersion": "1127",
+          "date": "2026-12-07T00:04:19.776Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1095.ipa",
-          "size": 146145880,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1127.ipa",
+          "size": 146180547,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
-        },
-        {
-          "version": "1.0.0-beta9-ios",
-          "buildVersion": "1.0.0-beta9-ios",
-          "date": "2026-12-03",
-          "localizedDescription": "iCube 1.0.0-beta9-ios Beta 9 for iOS",
-          "downloadURL": "https://icube-emu.com/builds-versioned/1.0.0/iOS-Beta9/iCube.ipa",
-          "size": 82799373,
-          "minOSVersion": "15.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "betaNumber": 9
-        },
-        {
-          "version": "1.0.0-beta8-ios",
-          "buildVersion": "1.0.0-beta8-ios",
-          "date": "2026-12-03",
-          "localizedDescription": "iCube 1.0.0-beta8-ios Beta 8 for iOS",
-          "downloadURL": "https://icube-emu.com/builds-versioned/1.0.0/iOS-Beta8/iCube.ipa",
-          "size": 82893911,
-          "minOSVersion": "15.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "betaNumber": 8
-        },
-        {
-          "version": "1.0.0-beta7-ios",
-          "buildVersion": "1.0.0-beta7-ios",
-          "date": "2026-12-03",
-          "localizedDescription": "iCube 1.0.0-beta7-ios Beta 7 for iOS",
-          "downloadURL": "https://icube-emu.com/builds-versioned/1.0.0/iOS-Beta7/iCube.ipa",
-          "size": 82893502,
-          "minOSVersion": "15.6",
-          "platform": "iOS",
-          "isBeta": true,
-          "betaNumber": 7
         }
       ]
     },
