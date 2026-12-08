@@ -420,6 +420,32 @@
       ]
     },
     {
+      "name": "CamScanner",
+      "type": 1,
+      "bundleID": "com.intsig.CamScannerLite",
+      "bundleIdentifier": "com.intsig.CamScannerLite",
+      "version": "6.91.1",
+      "versionDate": "2025-10-25",
+      "fullDate": "20251025035144",
+      "size": 170244178,
+      "down": "https://appstore.sidelix.vip/download-repo-source/1397",
+      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1397",
+      "download_page_url": "https://appstore.sidelix.vip/apps/13/1841",
+      "appstore_download_count": 1573,
+      "developerName": "Holloway",
+      "localizedDescription": "Injected with VIP",
+      "icon": "https://appstore.sidelix.vip/images/1761378283.png",
+      "iconURL": "https://appstore.sidelix.vip/images/1761378283.png",
+      "requires_trollstore": false,
+      "requires_jailbreak": false,
+      "install_notes": "After installing, go to Settings > General > VPN & Device Management to trust the certificate.",
+      "support_url": "https://nabzclan.vip/threads/official-nabz-clan-social-medias.13/",
+      "developer_url": "https://appstore.sidelix.vip/developer/13",
+      "tags": [
+        "Tweaked App"
+      ]
+    },
+    {
       "name": "LiveWallpapersFree",
       "type": 1,
       "bundleID": "com.apalonapps.livewallpapersfree",
@@ -1771,17 +1797,6 @@
       "developerName": "",
       "localizedDescription": "",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/dev.mineek.muffinstore.png"
-    },
-    {
-      "name": "MoisesPremium",
-      "bundleIdentifier": "ai.moises",
-      "version": "2.40.0",
-      "versionDate": "2024-10-11",
-      "size": 60999285,
-      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/MoisesPremium/MoisesPremium-2.40.0.ipa",
-      "developerName": "Manpreet Singh @thisismanpreeets",
-      "localizedDescription": "Removed from the repo: Patched.\nLast updated: 06-23-2024\nStatus: \u274c",
-      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/ai.moises.png"
     }
   ],
   "userInfo": {}
