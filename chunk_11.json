@@ -4,6 +4,32 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_11.json",
   "apps": [
     {
+      "name": "Sleepzy",
+      "type": 1,
+      "bundleID": "com.apalonapps.smartalarmfree",
+      "bundleIdentifier": "com.apalonapps.smartalarmfree",
+      "version": "3.46.13",
+      "versionDate": "2025-10-25",
+      "fullDate": "20251025040507",
+      "size": 131877191,
+      "down": "https://appstore.sidelix.vip/download-repo-source/1505",
+      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1505",
+      "download_page_url": "https://appstore.sidelix.vip/apps/13/1895",
+      "appstore_download_count": 255,
+      "developerName": "Holloway",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://appstore.sidelix.vip/images/1761379121.png",
+      "iconURL": "https://appstore.sidelix.vip/images/1761379121.png",
+      "requires_trollstore": false,
+      "requires_jailbreak": false,
+      "install_notes": "After installing, go to Settings > General > VPN & Device Management to trust the certificate.",
+      "support_url": "https://nabzclan.vip/threads/official-nabz-clan-social-medias.13/",
+      "developer_url": "https://appstore.sidelix.vip/developer/13",
+      "tags": [
+        "Tweaked App"
+      ]
+    },
+    {
       "name": "Converse",
       "type": 1,
       "bundleID": "com.itranslate.itranslateone",
@@ -1786,17 +1812,6 @@
       "developerName": "binnichtaktiv's iPA Library",
       "localizedDescription": "Injected with Satella. Simple music streaming app: sort your favorite music videos, create playlists, share them with friends, and beyond. A user requested it so here it is.\nLast updated: 07-18-2024\nStatus: \u2705",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.feelthemusi.musi.png"
-    },
-    {
-      "name": "MuffinStore",
-      "bundleIdentifier": "dev.mineek.muffinstore",
-      "version": "1.1",
-      "versionDate": "2024-10-11",
-      "size": 29281,
-      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/MuffinStore/MuffinStore-1.1.ipa",
-      "developerName": "",
-      "localizedDescription": "",
-      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/dev.mineek.muffinstore.png"
     }
   ],
   "userInfo": {}
