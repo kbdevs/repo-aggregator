@@ -4,6 +4,54 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_3.json",
   "apps": [
     {
+      "name": "PixelColor",
+      "type": 1,
+      "bundleID": "com.djitlabs.pixelcolor",
+      "bundleIdentifier": "com.djitlabs.pixelcolor",
+      "version": "6.05.00",
+      "versionDate": "2026-10-27",
+      "fullDate": "20261027200228",
+      "size": 55488714,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-10-2026/PixelColor_6.05.00_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-10-2026/PixelColor_6.05.00_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.djitlabs.pixelcolor.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.djitlabs.pixelcolor.png"
+    },
+    {
+      "name": "FLTR",
+      "type": 1,
+      "bundleID": "com.feelty",
+      "bundleIdentifier": "com.feelty",
+      "version": "4.22.1",
+      "versionDate": "2026-10-27",
+      "fullDate": "20261027181029",
+      "size": 113962139,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-10-2026/FLTR_4.22.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-10-2026/FLTR_4.22.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.feelty.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.feelty.png"
+    },
+    {
+      "name": "DesignLab",
+      "type": 1,
+      "bundleID": "com.apperto.piclabhd",
+      "bundleIdentifier": "com.apperto.piclabhd",
+      "version": "5.57.6",
+      "versionDate": "2026-10-26",
+      "fullDate": "20261026133140",
+      "size": 115948511,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-10-2026/DesignLab_5.57.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-10-2026/DesignLab_5.57.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apperto.piclabhd.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apperto.piclabhd.png"
+    },
+    {
       "name": "DtdSounds",
       "type": 1,
       "bundleID": "com.dtd.aroundu",
@@ -52,22 +100,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.getupnote.ios.png"
     },
     {
-      "name": "simpletimer",
-      "type": 1,
-      "bundleID": "com.andyworks.timer",
-      "bundleIdentifier": "com.andyworks.timer",
-      "version": "3.23",
-      "versionDate": "2026-10-24",
-      "fullDate": "20261024012913",
-      "size": 187919747,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-10-2026/simpletimer_3.23_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-10-2026/simpletimer_3.23_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.timer.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.timer.png"
-    },
-    {
       "name": "Mindllama",
       "type": 1,
       "bundleID": "com.vitalii.mind",
@@ -114,22 +146,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.textasticapp.textastic-universal.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.textasticapp.textastic-universal.png"
-    },
-    {
-      "name": "andyworkscalculator",
-      "type": 1,
-      "bundleID": "com.andyworks.calculator",
-      "bundleIdentifier": "com.andyworks.calculator",
-      "version": "3.24",
-      "versionDate": "2026-10-22",
-      "fullDate": "20261022014019",
-      "size": 128834217,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-10-2026/andyworkscalculator_3.24_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-10-2026/andyworkscalculator_3.24_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.calculator.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.calculator.png"
     },
     {
       "name": "Pigment",
@@ -530,22 +546,6 @@
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.jps.gpspeedhud.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.jps.gpspeedhud.png"
-    },
-    {
-      "name": "PhotoSync",
-      "type": 1,
-      "bundleID": "com.touchbyte.PhotoSync",
-      "bundleIdentifier": "com.touchbyte.PhotoSync",
-      "version": "4.10",
-      "versionDate": "2026-09-04",
-      "fullDate": "20260904203011",
-      "size": 37279725,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-09-2026/PhotoSync_4.10_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-09-2026/PhotoSync_4.10_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Premium",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.touchbyte.PhotoSync.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.touchbyte.PhotoSync.png"
     },
     {
       "name": "MyCalendar",
