@@ -4,17 +4,6 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_12.json",
   "apps": [
     {
-      "name": "MuffinStore",
-      "bundleIdentifier": "dev.mineek.muffinstore",
-      "version": "1.1",
-      "versionDate": "2024-10-11",
-      "size": 29281,
-      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/MuffinStore/MuffinStore-1.1.ipa",
-      "developerName": "",
-      "localizedDescription": "",
-      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/dev.mineek.muffinstore.png"
-    },
-    {
       "name": "MoisesPremium",
       "bundleIdentifier": "ai.moises",
       "version": "2.40.0",
@@ -1239,12 +1228,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11573",
-          "marketingVersion": "3.4.0-alpha.20261208.42bbe8f",
-          "date": "2026-12-08",
-          "localizedDescription": "Alpha build 42bbe8f \u00b7 2026-12-08\n\nChanges in this build:\n\u2022 build(deps): emulator-content-server 0.1.10\n\nInstalls alongside the stable app. Built automatically from develop \u2014 expect rough edges.",
+          "buildVersion": "11583",
+          "marketingVersion": "3.4.0-alpha.20261214.e0240ec",
+          "date": "2026-12-14",
+          "localizedDescription": "Alpha build e0240ec \u00b7 2026-12-14\n\nChanges in this build:\n\u2022 bump dolphin\n\u2022 build(stella): fall back to source when the prebuilt engine is stale (#3999)\n\u2022 [Agent] fix: probe rpath candidates lazily in the framework check (#3998)\n\u2022 build: make the embedded-framework check follow dyld load order (#3997)\n\u2022 build: fail the archive when an extension links a framework the app doesn't ship (#3996)\n\u2022 [Agent] Remind sideloaded installs about updates and signing (#3995)\n\u2022 [Agent] build: fetch custom libretro dylibs without a token (#3994)\n\u2022 bump dolphin\n\u2022 CI: upload smoke-build simulator app to Revyl for Proof of Changes (#3991)\n\u2022 build(dolphin): pin core ee512239ff with shader mode rebuild and PGO\n\nInstalls alongside the stable app. Built automatically from develop \u2014 expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 793567441,
+          "size": 792996527,
           "minOSVersion": "17.0"
         }
       ],
@@ -3032,11 +3021,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1266",
-          "date": "2026-12-11T16:35:06.115Z",
+          "buildVersion": "1287",
+          "date": "2026-12-14T04:45:26.093Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1266.ipa",
-          "size": 145950821,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1287.ipa",
+          "size": 145950803,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true

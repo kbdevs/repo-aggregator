@@ -4,6 +4,38 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_4.json",
   "apps": [
     {
+      "name": "TickTick",
+      "type": 1,
+      "bundleID": "com.TickTick.task",
+      "bundleIdentifier": "com.TickTick.task",
+      "version": "8.0.90",
+      "versionDate": "2026-05-23",
+      "fullDate": "20260523030638",
+      "size": 107273987,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-05-2026/TickTick_8.0.90_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-05-2026/TickTick_8.0.90_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Pro",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.TickTick.task.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.TickTick.task.png"
+    },
+    {
+      "name": "Impulse",
+      "type": 1,
+      "bundleID": "gen.tech.impulse",
+      "bundleIdentifier": "gen.tech.impulse",
+      "version": "1.48.2",
+      "versionDate": "2026-05-23",
+      "fullDate": "20260523030630",
+      "size": 122568280,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-05-2026/Impulse_1.48.2_IAP_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-05-2026/Impulse_1.48.2_IAP_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with IAP",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/gen.tech.impulse.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/gen.tech.impulse.png"
+    },
+    {
       "name": "BodyFast",
       "type": 1,
       "bundleID": "de.BodyFast.BodyFast2",
@@ -498,22 +530,6 @@
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ylee.studio.instories.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ylee.studio.instories.png"
-    },
-    {
-      "name": "Window",
-      "type": 1,
-      "bundleID": "tech.calstephens.Window",
-      "bundleIdentifier": "tech.calstephens.Window",
-      "version": "4.3.12",
-      "versionDate": "2026-05-13",
-      "fullDate": "20260513132450",
-      "size": 78881751,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-05-2026/Window_4.3.12_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-05-2026/Window_4.3.12_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.calstephens.Window.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.calstephens.Window.png"
     },
     {
       "name": "SwiftyCompiler",
@@ -1490,22 +1506,6 @@
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/camera.lux.kino.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/camera.lux.kino.png"
-    },
-    {
-      "name": "Stepz",
-      "type": 1,
-      "bundleID": "com.visualhype.pedometer",
-      "bundleIdentifier": "com.visualhype.pedometer",
-      "version": "4.10.36",
-      "versionDate": "2026-03-27",
-      "fullDate": "20260327135308",
-      "size": 29459644,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-03-2026/Stepz_4.10.36_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-03-2026/Stepz_4.10.36_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.visualhype.pedometer.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.visualhype.pedometer.png"
     },
     {
       "name": "DrawGesturesFigureDrawing",
