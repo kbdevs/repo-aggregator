@@ -4,6 +4,22 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_4.json",
   "apps": [
     {
+      "name": "Todoist",
+      "type": 1,
+      "bundleID": "com.todoist.ios",
+      "bundleIdentifier": "com.todoist.ios",
+      "version": "26.5.19",
+      "versionDate": "2026-05-29",
+      "fullDate": "20260529122749",
+      "size": 143597540,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-05-2026/Todoist_26.5.19_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-05-2026/Todoist_26.5.19_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Premium",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.todoist.ios.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.todoist.ios.png"
+    },
+    {
       "name": "LoFiCam",
       "type": 1,
       "bundleID": "com.paha.LoFiCam",
@@ -1634,22 +1650,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dny.flmccam.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dny.flmccam.png"
-    },
-    {
-      "name": "Focos",
-      "type": 1,
-      "bundleID": "com.focos",
-      "bundleIdentifier": "com.focos",
-      "version": "2.11.38",
-      "versionDate": "2026-03-26",
-      "fullDate": "20260326134727",
-      "size": 329240616,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-03-2026/Focos_2.11.38_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-03-2026/Focos_2.11.38_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Pro",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.focos.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.focos.png"
     },
     {
       "name": "AIMarvels",
