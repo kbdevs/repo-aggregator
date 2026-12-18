@@ -4,6 +4,38 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_4.json",
   "apps": [
     {
+      "name": "VideoShow",
+      "type": 1,
+      "bundleID": "com.enjoy.VideoShow",
+      "bundleIdentifier": "com.enjoy.VideoShow",
+      "version": "6.1.20",
+      "versionDate": "2026-05-29",
+      "fullDate": "20260529124343",
+      "size": 286542874,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-05-2026/VideoShow_6.1.20_VIP_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-05-2026/VideoShow_6.1.20_VIP_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with VIP",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.enjoy.VideoShow.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.enjoy.VideoShow.png"
+    },
+    {
+      "name": "Pedometer",
+      "type": 1,
+      "bundleID": "com.crossforward.pedometer",
+      "bundleIdentifier": "com.crossforward.pedometer",
+      "version": "8.0.3",
+      "versionDate": "2026-05-29",
+      "fullDate": "20260529124328",
+      "size": 88739100,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-05-2026/Pedometer_8.0.3_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-05-2026/Pedometer_8.0.3_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Premium",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.crossforward.pedometer.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.crossforward.pedometer.png"
+    },
+    {
       "name": "Todoist",
       "type": 1,
       "bundleID": "com.todoist.ios",
@@ -1556,22 +1588,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.algoriddim.djay-iphone-free.png"
     },
     {
-      "name": "30DayFitness",
-      "type": 1,
-      "bundleID": "com.vigorapps.30DayFitness",
-      "bundleIdentifier": "com.vigorapps.30DayFitness",
-      "version": "6.29.24",
-      "versionDate": "2026-03-30",
-      "fullDate": "20260330133521",
-      "size": 50311096,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-03-2026/30DayFitness_6.29.24_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-03-2026/30DayFitness_6.29.24_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.vigorapps.30DayFitness.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.vigorapps.30DayFitness.png"
-    },
-    {
       "name": "FRZYSPORT",
       "type": 1,
       "bundleID": "com.ntosport.app",
@@ -1826,22 +1842,6 @@
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.cocologics.ProCamera.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.cocologics.ProCamera.png"
-    },
-    {
-      "name": "Blossom",
-      "type": 1,
-      "bundleID": "com.apalonapps.plants",
-      "bundleIdentifier": "com.apalonapps.plants",
-      "version": "2.62.30",
-      "versionDate": "2026-03-19",
-      "fullDate": "20260319135832",
-      "size": 246121138,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-03-2026/Blossom_2.62.30_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-03-2026/Blossom_2.62.30_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.plants.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.plants.png"
     },
     {
       "name": "CodeRunner",
