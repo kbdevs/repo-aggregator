@@ -4,6 +4,38 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_2.json",
   "apps": [
     {
+      "name": "Osmosis",
+      "type": 1,
+      "bundleID": "com.osmose-it.osmosis",
+      "bundleIdentifier": "com.osmose-it.osmosis",
+      "version": "6.0.11",
+      "versionDate": "2026-12-14",
+      "fullDate": "20261214155935",
+      "size": 39319422,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Osmosis_6.0.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Osmosis_6.0.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.osmose-it.osmosis.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.osmose-it.osmosis.png"
+    },
+    {
+      "name": "PdfEdit",
+      "type": 1,
+      "bundleID": "com.apalonapps.pdfeditor",
+      "bundleIdentifier": "com.apalonapps.pdfeditor",
+      "version": "2.14.23",
+      "versionDate": "2026-12-14",
+      "fullDate": "20261214154757",
+      "size": 385403400,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/PdfEdit_2.14.23_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/PdfEdit_2.14.23_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.pdfeditor.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.pdfeditor.png"
+    },
+    {
       "name": "VideoMusic",
       "type": 1,
       "bundleID": "com.flyingnayeem.nmVideoMergerJune",
@@ -260,22 +292,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grailr.CARROTweather.png"
     },
     {
-      "name": "Slopes",
-      "type": 1,
-      "bundleID": "com.consumedbycode.slopes",
-      "bundleIdentifier": "com.consumedbycode.slopes",
-      "version": "2026.23",
-      "versionDate": "2026-12-13",
-      "fullDate": "20261213013724",
-      "size": 107709213,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Slopes_2026.23_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Slopes_2026.23_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png"
-    },
-    {
       "name": "RunGo",
       "type": 1,
       "bundleID": "com.leapingcoyote.rungo",
@@ -386,22 +402,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leshko.flap.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leshko.flap.png"
-    },
-    {
-      "name": "Hevy",
-      "type": 1,
-      "bundleID": "com.hevyapp.hevy",
-      "bundleIdentifier": "com.hevyapp.hevy",
-      "version": "3.5.0",
-      "versionDate": "2026-12-11",
-      "fullDate": "20261211223226",
-      "size": 153104673,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Hevy_3.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Hevy_3.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png"
     },
     {
       "name": "Unfold",
