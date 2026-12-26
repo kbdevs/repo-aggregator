@@ -4,6 +4,54 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_2.json",
   "apps": [
     {
+      "name": "Labbet",
+      "type": 1,
+      "bundleID": "app.labbet.labbet",
+      "bundleIdentifier": "app.labbet.labbet",
+      "version": "2.71",
+      "versionDate": "2026-12-17",
+      "fullDate": "20261217090536",
+      "size": 86229488,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Labbet_2.71_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Labbet_2.71_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.labbet.labbet.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.labbet.labbet.png"
+    },
+    {
+      "name": "Duolingo",
+      "type": 1,
+      "bundleID": "com.duolingo.DuolingoMobile",
+      "bundleIdentifier": "com.duolingo.DuolingoMobile",
+      "version": "7.152.1",
+      "versionDate": "2026-12-17",
+      "fullDate": "20261217074318",
+      "size": 215243263,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Duolingo_7.152.1_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Duolingo_7.152.1_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Premium",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.duolingo.DuolingoMobile.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.duolingo.DuolingoMobile.png"
+    },
+    {
+      "name": "SNOW",
+      "type": 1,
+      "bundleID": "com.campmobile.snow",
+      "bundleIdentifier": "com.campmobile.snow",
+      "version": "15.6.0",
+      "versionDate": "2026-12-17",
+      "fullDate": "20261217072621",
+      "size": 195424350,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/SNOW_15.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/SNOW_15.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.campmobile.snow.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.campmobile.snow.png"
+    },
+    {
       "name": "Tripsy",
       "type": 1,
       "bundleID": "app.tripsy.ios",
@@ -802,22 +850,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png"
-    },
-    {
-      "name": "Uplens",
-      "type": 1,
-      "bundleID": "app.uplens",
-      "bundleIdentifier": "app.uplens",
-      "version": "4.5.1",
-      "versionDate": "2026-12-12",
-      "fullDate": "20261212230557",
-      "size": 179510135,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Uplens_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Uplens_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png"
     },
     {
       "name": "VideoLite",
@@ -1860,22 +1892,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.impalastudios.theweatherfree.png"
     },
     {
-      "name": "Wallcraft",
-      "type": 1,
-      "bundleID": "com.wallpaperscraft.wallpapers",
-      "bundleIdentifier": "com.wallpaperscraft.wallpapers",
-      "version": "3.44",
-      "versionDate": "2026-11-23",
-      "fullDate": "20261123132907",
-      "size": 130057815,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-11-2026/Wallcraft_3.44_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-11-2026/Wallcraft_3.44_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Pro",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wallpaperscraft.wallpapers.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wallpaperscraft.wallpapers.png"
-    },
-    {
       "name": "DaVinci",
       "type": 1,
       "bundleID": "com.hubx.imagination",
@@ -1986,22 +2002,6 @@
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tapinfinity.HdjcXcode7.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tapinfinity.HdjcXcode7.png"
-    },
-    {
-      "name": "LookUp",
-      "type": 1,
-      "bundleID": "in.muditbhargava.LookUp",
-      "bundleIdentifier": "in.muditbhargava.LookUp",
-      "version": "13.1.1",
-      "versionDate": "2026-11-15",
-      "fullDate": "20261115033300",
-      "size": 140713444,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-11-2026/LookUp_13.1.1_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-11-2026/LookUp_13.1.1_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Premium",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/in.muditbhargava.LookUp.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/in.muditbhargava.LookUp.png"
     }
   ],
   "userInfo": {}
