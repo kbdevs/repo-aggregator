@@ -4,6 +4,22 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_3.json",
   "apps": [
     {
+      "name": "NFCTools",
+      "type": 1,
+      "bundleID": "com.wakdev.wdnfc",
+      "bundleIdentifier": "com.wakdev.wdnfc",
+      "version": "3.6",
+      "versionDate": "2026-11-15",
+      "fullDate": "20261115212326",
+      "size": 8630531,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-11-2026/NFCTools_3.6_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-11-2026/NFCTools_3.6_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Pro",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wakdev.wdnfc.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wakdev.wdnfc.png"
+    },
+    {
       "name": "foriOS",
       "type": 1,
       "bundleID": "com.tapinfinity.HdjcXcode7",
@@ -1986,22 +2002,6 @@
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.benkyo.Benkyo.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.benkyo.Benkyo.png"
-    },
-    {
-      "name": "Anime",
-      "type": 1,
-      "bundleID": "com.wallpapershub.anime",
-      "bundleIdentifier": "com.wallpapershub.anime",
-      "version": "4.2.3",
-      "versionDate": "2026-05-29",
-      "fullDate": "20260529124414",
-      "size": 87300172,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-05-2026/Anime_4.2.3_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-05-2026/Anime_4.2.3_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Pro",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wallpapershub.anime.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wallpapershub.anime.png"
     }
   ],
   "userInfo": {}

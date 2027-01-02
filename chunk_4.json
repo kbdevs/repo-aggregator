@@ -4,6 +4,22 @@
   "sourceURL": "https://raw.githubusercontent.com/kbdevs/repo-aggregator/main/chunk_4.json",
   "apps": [
     {
+      "name": "Anime",
+      "type": 1,
+      "bundleID": "com.wallpapershub.anime",
+      "bundleIdentifier": "com.wallpapershub.anime",
+      "version": "4.2.3",
+      "versionDate": "2026-05-29",
+      "fullDate": "20260529124414",
+      "size": 87300172,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-05-2026/Anime_4.2.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-05-2026/Anime_4.2.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Pro",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wallpapershub.anime.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wallpapershub.anime.png"
+    },
+    {
       "name": "VideoShow",
       "type": 1,
       "bundleID": "com.enjoy.VideoShow",
@@ -674,22 +690,6 @@
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ylee.studio.instories.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ylee.studio.instories.png"
-    },
-    {
-      "name": "SwiftyCompiler",
-      "type": 1,
-      "bundleID": "com.hassantaleb.SwiftCompiler",
-      "bundleIdentifier": "com.hassantaleb.SwiftCompiler",
-      "version": "9.19",
-      "versionDate": "2026-05-11",
-      "fullDate": "20260511231845",
-      "size": 32575445,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-05-2026/SwiftyCompiler_9.19_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-05-2026/SwiftyCompiler_9.19_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hassantaleb.SwiftCompiler.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hassantaleb.SwiftCompiler.png"
     },
     {
       "name": "PilotPro",
